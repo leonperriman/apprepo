@@ -14,5 +14,13 @@
     "package": "com.openai.chatgpt",
     "version": "1.2026.328",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0001.apkm"
-  }
+  },
+  {
+    "name": "Chrome",
+    "icon": "https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=w240-h480-rw",
+    "description": "El navegador rápido y seguro de Google.",
+    "package": "com.android.chrome",
+    "version": "158.0.8127.44",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0002.apk"
+  },
 ]
