@@ -2,9 +2,17 @@
   {
     "name": "WhatsApp",
     "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA=w240-h480-rw",
-    "description": "Simple. Reliable. Private",
+    "description": "Simple. Reliable. Private.",
     "package": "com.whatsapp",
     "version": "2.26.47.72",
     "download": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17564883&key=d0a0881fc51896554394f057d7e2f98d10631327&forcebaseapk=true"
+  },
+  {
+    "name": "ChatGpt",
+    "icon": "https://play-lh.googleusercontent.com/T9J8e9oxxPd600j_KPM4KK2GHfNpUpGBdTy8lHPXBXpOUfGusRuZXj0UMgFNrP8we6LVt9V-AibEgcLootE6VK4=w240-h480-rw",
+    "description": "Your AI assistant for writing, search, image generation, and more.",
+    "package": "com.openai.chatgpt",
+    "version": "1.2026.328",
+    "download": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=17547189&key=c9ae3068f2d566876f403669f80effe0bef64bcf"
   }
 ]
