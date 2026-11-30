@@ -47,12 +47,20 @@
     "version": "457.0.0.55.73",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0005.apk"
   },
-    {
+  {
     "name": "Facebook",
     "icon": "https://play-lh.googleusercontent.com/12KEJDhgk6oyE1VgmfCuFzFrQripZ_endElbvEhU1rZawQgV3RI-v3II8fDslI1sdC_WKBkmtxS3jxuIihk33Q=w240-h480-rw",
-    "description": "Explora lo que te apasiona",
+    "description": "Explora lo que te apasiona.",
     "package": "com.facebook.katana",
     "version": "588.0.0.42.55",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0006.apk"
+  },
+  {
+    "name": "Spotify",
+    "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=w240-h480-rw",
+    "description": "Escucha canciones y pódcasts, crea listas y descubre música que te encantará.",
+    "package": "com.spotify.music",
+    "version": "9.2.2.2593",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0007.apk"
   }
 ]
