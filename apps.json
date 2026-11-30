@@ -30,5 +30,13 @@
     "package": "com.android.chrome",
     "version": "21.47.483-SECONDARY",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0003.apk"
+  },
+{
+    "name": "TikTok",
+    "icon": "https://play-lh.googleusercontent.com/2o7iuqPe-0msP3DvNhzoOgNo4eZ6GkL_RtGVeKyBn5UBQAW5cw-GW5V3wDOHB1yTQuqWzrFLFOv2u4_5ea1uhg=w480-h960-rw",
+    "description": "Esta app es Para Ti. Descubre vídeos, música, tendencias, LIVEs y mucho más",
+    "package": "com.zhiliaoapp.musically",
+    "version": "48.0.4",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0004.apk"
   }
 ]
