@@ -38,5 +38,13 @@
     "package": "com.zhiliaoapp.musically",
     "version": "48.0.4",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0004.apk"
+  },
+  {
+    "name": "Instagram",
+    "icon": "https://play-lh.googleusercontent.com/yHi59jmO_lVamcyJ1i3rM1_E8bAiAspShnGjjURq05ipQQSUksO3QVEsXTegRSqul038-4YNA7O644XAcx251Q=w480-h960-rw",
+    "description": "Create & share photos, stories, & reels with friends you love",
+    "package": "com.instagram.android",
+    "version": "457.0.0.55.73",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0005.apk"
   }
 ]
