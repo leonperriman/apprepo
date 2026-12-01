@@ -70,5 +70,13 @@
     "package": "com.roblox.client",
     "version": "2.748.1527",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0008.apk"
+  },
+    {
+    "name": "F-Droid",
+    "icon": "https://f-droid.org/assets/favicon_AfYQ36xPEzFjJiCTyBFVmfWkajkehilUd2geASywhxM=.png",
+    "description": "F-Droid es el ecosistema de distribución de aplicaciones para Android en el que tu libertad como usuario es lo primero. Descubre nuestra tienda de aplicaciones, explora el mundo de aplicaciones libres y de código abierto (FOSS) y aprende sobre nuestras herramientas de distribución de aplicaciones.",
+    "package": "org.fdroid.fdroid",
+    "version": "2.0.3",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0009.apk"
   }
 ]
