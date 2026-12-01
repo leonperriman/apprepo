@@ -94,5 +94,12 @@
     "package": "com.apkmirror.helper.prod",
     "version": "3.0.2",
     "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0011.apk"
+  },
+  {
+    "name": "Geometry Dash Lite",
+    "icon": "https://www.apkmirror.com/wp-content/themes/APKMirror/ap_resize/ap_resize.php?src=https%3A%2F%2Fdownloadr2.apkmirror.com%2Fwp-content%2Fuploads%2F2022%2F06%2F37%2F62a20da28fdac.png&w=96&h=96&q=100",
+    "description": "Jump and fly your way through danger in this rhythm-based action platformer!\n\nPrepare for a near impossible challenge in the world of Geometry Dash. Push your skills to the limit as you jump, fly and flip your way through dangerous passages and spiky obstacles.\n\nSimple one touch game play that will keep you entertained for hours!\n\nCheck out the full version for new levels, soundtracks, achievements, online level editor and much much more!\n\nGame Features\n• Rhythm-based Action Platforming!\n• Unlock new icons and colors to customize your character!\n• Fly rockets, flip gravity and much more!\n• Use practice mode to sharpen your skills!\n• Challenge yourself with the near impossible!",
+    "version": "2.2.148",
+    "download": "https://github.com/leonperriman/apprepo/releases/download/assets/0012.apk"
   }
 ]
